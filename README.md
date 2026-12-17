@@ -37,6 +37,6 @@ npx create-swarm my-hive --agents 12 --chain base
 ---
 
 <p align="center">
-  <img src="./assets/footer.gif" alt="Footer Banner" width="100%" />
+  <img src="assets/Swarm_to_the_hive_cb5ed18a.gif" alt="Footer Banner" width="100%" />
 </p>
 
