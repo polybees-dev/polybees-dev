@@ -1,12 +1,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090E19,45:123A55,75:D89F32,100:F4D06F&text=SWARM%20DEVELOPER&fontSize=44&fontColor=FFFFFF&fontAlignY=40&desc=Decentralized%20Intelligence.%20Collective%20Evolution.&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Polybees Network Banner"/>
+
 # Hi there, I'm Swarm Developer 👋
 
-*Building small agents that do big things together. 🐝 Multi-agent systems, automation and Web3 tinkering.*
+            *Building small agents that do big things together. 🐝 Multi-agent systems, automation and Web3 tinkering.*
 [![Agents](https://img.shields.io/badge/AGENTS-1247_deployed-FFB524?style=for-the-badge&logo=hive&logoColor=black&labelColor=071224)](https://github.com/polybees-dev)
 [![HiveMind](https://img.shields.io/badge/HIVEMIND-v4.2.0-38E1FF?style=for-the-badge&logo=dataiku&logoColor=black&labelColor=071224)](https://github.com/polybees-dev)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--1111--000--11-A6CE39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=071224)](https://orcid.org/0000-1111-000-11)
 ![Views](https://komarev.com/ghpvc/?username=polybees-dev&color=FFB524&style=for-the-badge&label=PROFILE+VIEWS)
-📍 The Hive (Decentralized) · 🏢 @polybees-labs · 📫 hello@polybees.dev · 🧪 [ORCID 0000-1111-000-11](https://orcid.org/0000-1111-000-11)
+                  📍 The Hive (Decentralized) · 🏢 @polybees-labs · 📫 polybees@icloud.com · 🧪 [ORCID 0000-1111-000-11](https://orcid.org/0000-1111-000-11)
 ## 🧠 What I do
 - 🤖 **Multi-agent orchestration** — CrewAI, AutoGen & HiveMind (12ms waggle consensus)
 - ⚙️ **Automation at scale** — 1,284 workflows, 99.98% uptime, self-healing
