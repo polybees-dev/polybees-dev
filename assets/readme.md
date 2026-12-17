@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/polybees-dev/polybees-dev/main/assets/banner.svg" alt="Swarm Developer — Multi-Agent AI Orchestration Framework" width="100%" />
+<img src="assets/GitHub_readme_banner_for_developers_ea2a15eb.jpg" alt="Swarm Developer — Multi-Agent AI Orchestration Framework" width="100%" />
 
 <br/>
 
