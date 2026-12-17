@@ -31,7 +31,7 @@ npx create-swarm my-hive --agents 12 --chain base
 
 32 audited contracts · 0 criticals · swarm-agent.eth
 ## 🤝 Let's build a swarm together 🐝
-📫 **hello@polybees.dev** · 💬 [Discussions](https://github.com/polybees-dev) · 🧪 [ORCID](https://orcid.org/0000-1111-000-11)
+📫 **hello@polybees@icloud.com** · 💬 [Discussions](https://github.com/polybees-dev) · 🧪 [ORCID](https://orcid.org/0000-1111-000-11)
 *2 collab slots open for Q1 2027 — replies < 24h.*
 
 ---
