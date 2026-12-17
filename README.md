@@ -2,14 +2,16 @@
 
 # Hi there, I'm Swarm Developer 👋
 
-            *Building small agents that do big things together. 🐝 Multi-agent systems, automation and Web3 tinkering.*
+            *Building small agents that do big things together.*
+            *🐝 Multi-agent systems, automation and Web3 tinkering.*
             
    [![Agents](https://img.shields.io/badge/AGENTS-1247_deployed-FFB524?style=for-the-badge&logo=hive&logoColor=black&labelColor=071224)](https://github.com/polybees-dev)
     [![HiveMind](https://img.shields.io/badge/HIVEMIND-v4.2.0-38E1FF?style=for-the-badge&logo=dataiku&logoColor=black&labelColor=071224)](https://github.com/polybees-dev)
     [![ORCID](https://img.shields.io/badge/ORCID-0000--1111--000--11-A6CE39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=071224)](https://orcid.org/0000-1111-000-11)
      ![Views](https://komarev.com/ghpvc/?username=polybees-dev&color=FFB524&style=for-the-badge&label=PROFILE+VIEWS)
            
-                  📍 The Hive (Decentralized) · 🏢 @polybees-labs · 📫 polybees@icloud.com · 🧪 [ORCID 0000-1111-000-11](https://orcid.org/0000-1111-000-11)
+                  📍 The Hive (Decentralized) · 🏢 @polybees-labs · 📫 polybees@icloud.com · 
+                             🧪 [ORCID 0000-1111-000-11](https://orcid.org/0000-1111-000-11)
                   
 ## 🧠 What I do
 
@@ -32,6 +34,9 @@ npx create-swarm my-hive --agents 12 --chain base
 📫 **hello@polybees.dev** · 💬 [Discussions](https://github.com/polybees-dev) · 🧪 [ORCID](https://orcid.org/0000-1111-000-11)
 *2 collab slots open for Q1 2027 — replies < 24h.*
 
+---
+
 <p align="center">
-  <img src="./footer.gif" alt="Footer Banner" width="100%" />
+  <img src="./assets/footer.gif" alt="Footer Banner" width="100%" />
 </p>
+
