@@ -1,3 +1,5 @@
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090E19,45:123A55,75:D89F32,100:F4D06F&text=SWARM%20DEVELOPER&fontSize=44&fontColor=FFFFFF&fontAlignY=40&desc=Decentralized%20Intelligence.%20Collective%20Evolution.&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Polybees Network Banner"/>
 # Hi there, I'm Swarm Developer 👋
 > *Building small agents that do big things together. 🐝 Multi-agent systems, automation and Web3 tinkering.*
 [![Agents](https://img.shields.io/badge/AGENTS-1247_deployed-FFB524?style=for-the-badge&logo=hive&logoColor=black&labelColor=071224)](https://github.com/polybees-dev)
