@@ -30,3 +30,5 @@ npx create-swarm my-hive --agents 12 --chain base
 ## 🤝 Let's build a swarm together 🐝
 📫 **hello@polybees.dev** · 💬 [Discussions](https://github.com/polybees-dev) · 🧪 [ORCID](https://orcid.org/0000-1111-000-11)
 *2 collab slots open for Q1 2027 — replies < 24h.*
+
+https://github.com/user-attachments/assets/4cc2345c-8865-4d8a-ae55-9238a36b3533
